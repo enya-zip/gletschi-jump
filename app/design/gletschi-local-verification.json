@@ -1,0 +1,46 @@
+{
+  "testedAt": "2026-11-13T14:30:22.372Z",
+  "testScope": "Local browser input, mock run-start endpoint; no live backend tested",
+  "intro": {
+    "highest": 3,
+    "score": 510,
+    "lives": 3,
+    "won": true,
+    "time": 4.566666666666656,
+    "frames": 0
+  },
+  "win": {
+    "highest": 32,
+    "score": 7500,
+    "lives": 3,
+    "won": true,
+    "time": 41.29999999999894,
+    "frames": 2478
+  },
+  "second": {
+    "highest": 32,
+    "score": 7500,
+    "lives": 3,
+    "won": true,
+    "time": 43.766666666665465,
+    "frames": 2626
+  },
+  "pauseFrozen": true,
+  "audio": {
+    "music": true,
+    "effects": false
+  },
+  "prefs": {
+    "sound": false,
+    "music": false,
+    "motion": false
+  },
+  "errors": [],
+  "missing": [],
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

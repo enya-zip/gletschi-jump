@@ -1,0 +1,194 @@
+{
+  "all32Reachable": true,
+  "score": 7500,
+  "highest": 32,
+  "time": 39.566666666665704,
+  "frames": 2374,
+  "training": 3,
+  "timeout": 180.00000000003539,
+  "ownerValidated": true,
+  "immutable": true,
+  "replay": true,
+  "steps": [
+    {
+      "n": 32,
+      "value": 1160,
+      "highest": 1,
+      "from": 0
+    },
+    {
+      "n": 28,
+      "value": 2170,
+      "highest": 2,
+      "from": 1
+    },
+    {
+      "n": 36,
+      "value": 3180,
+      "highest": 3,
+      "from": 2
+    },
+    {
+      "n": 27,
+      "value": 4190,
+      "highest": 4,
+      "from": 3
+    },
+    {
+      "n": 18,
+      "value": 5200,
+      "highest": 5,
+      "from": 4
+    },
+    {
+      "n": 30,
+      "value": 6210,
+      "highest": 6,
+      "from": 5
+    },
+    {
+      "n": 31,
+      "value": 7220,
+      "highest": 7,
+      "from": 6
+    },
+    {
+      "n": 32,
+      "value": 8230,
+      "highest": 8,
+      "from": 7
+    },
+    {
+      "n": 1,
+      "value": 10390,
+      "highest": 10,
+      "from": 8
+    },
+    {
+      "n": 31,
+      "value": 11250,
+      "highest": 11,
+      "from": 10
+    },
+    {
+      "n": 35,
+      "value": 12250,
+      "highest": 12,
+      "from": 11
+    },
+    {
+      "n": 33,
+      "value": 13250,
+      "highest": 13,
+      "from": 12
+    },
+    {
+      "n": 27,
+      "value": 14250,
+      "highest": 14,
+      "from": 13
+    },
+    {
+      "n": 26,
+      "value": 15250,
+      "highest": 15,
+      "from": 14
+    },
+    {
+      "n": 42,
+      "value": 16250,
+      "highest": 16,
+      "from": 15
+    },
+    {
+      "n": 43,
+      "value": 17250,
+      "highest": 17,
+      "from": 16
+    },
+    {
+      "n": 26,
+      "value": 18250,
+      "highest": 18,
+      "from": 17
+    },
+    {
+      "n": 27,
+      "value": 19250,
+      "highest": 19,
+      "from": 18
+    },
+    {
+      "n": 37,
+      "value": 20400,
+      "highest": 20,
+      "from": 19
+    },
+    {
+      "n": 1,
+      "value": 22250,
+      "highest": 22,
+      "from": 20
+    },
+    {
+      "n": 22,
+      "value": 23250,
+      "highest": 23,
+      "from": 22
+    },
+    {
+      "n": 29,
+      "value": 24250,
+      "highest": 24,
+      "from": 23
+    },
+    {
+      "n": 28,
+      "value": 25250,
+      "highest": 25,
+      "from": 24
+    },
+    {
+      "n": 17,
+      "value": 26250,
+      "highest": 26,
+      "from": 25
+    },
+    {
+      "n": 33,
+      "value": 27250,
+      "highest": 27,
+      "from": 26
+    },
+    {
+      "n": 44,
+      "value": 28250,
+      "highest": 28,
+      "from": 27
+    },
+    {
+      "n": 41,
+      "value": 29250,
+      "highest": 29,
+      "from": 28
+    },
+    {
+      "n": 36,
+      "value": 30400,
+      "highest": 30,
+      "from": 29
+    },
+    {
+      "n": 34,
+      "value": 31250,
+      "highest": 31,
+      "from": 30
+    },
+    {
+      "n": 37,
+      "value": 32250,
+      "highest": 32,
+      "from": 31
+    }
+  ]
+}

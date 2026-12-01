@@ -1,0 +1,8 @@
+id,role,type,description,size/ratio,style line ref,source
+cover-photo,cover and menu,image,Gletschi at the glacier by Chantal Stucky,1920x1278,alpine-v1,reference_media[0]
+glacier,game background,image,Aletsch panorama from Eggishorn by Frederic Huber,16:9,alpine-v1,reference_media[1]
+mascot,player,svg,authored game interpretation of Gletschi,180x210,alpine-v1,reference_media[2]
+brand,brand logo,svg,Aletsch Arena official logo,original,brand,reference_media[3]
+gletschi-cover,launch cover,image,composed photograph and title,3:2,alpine-v1,reference_media[0]
+gletschi-og,sharing cover,image,composed photograph and title,1200x630,alpine-v1,reference_media[0]
+audio,game feedback and music,procedural,Web Audio original alpine melody and cues,180s,alpine-v1,authored
