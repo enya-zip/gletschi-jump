@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de-CH">
+<head><script src="hf-runtime.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gletschi Jump | Aletsch Arena</title>
+<meta name="description" content="Gletschi Jump: Halten, loslassen, hoch hinaus. Das kleine Sprungabenteuer in der Bergwelt der Aletsch Arena. Spiele direkt im Browser.">
+<meta name="theme-color" content="#082d40">
+<meta property="og:type" content="website"><meta property="og:title" content="Gletschi Jump">
+<meta property="og:description" content="Der Floh will hoch! Dein Sprungabenteuer in der Aletsch Arena.">
+<meta property="og:image" content="https://gletschi-jump.higgsfield.app/assets/gletschi-og.jpg">
+<meta property="og:url" content="https://gletschi-jump.higgsfield.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gletschi-jump.higgsfield.app/">
+<link rel="icon" type="image/png" href="./assets/favicon-32.png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="preload" as="image" href="./assets/glacier-3d.webp">
+<link rel="stylesheet" href="./style.css?v=20261114">
+</head>
+<body>
+<main id="app" aria-label="Gletschi Jump">
+<section id="cover" class="screen cover">
+ <div class="cover-photo"></div><div class="cover-shade"></div><div class="snow snow-one"></div><div class="snow snow-two"></div>
+ <div class="brand-top"><img src="./assets/brand.svg" alt="Aletsch Arena" class="brand"><span class="tag">DAS BERGABENTEUER</span></div>
+ <div class="cover-title"><p class="eyebrow">DER FLOH WILL HOCH.</p><h1>GLETSCHI<span>JUMP</span></h1><div class="title-line"><span></span> FEEL FREE. JUMP HIGH. <span></span></div></div>
+ <img class="cover-mascot" src="./assets/gletschi-3d.webp" alt="Gletschi"><div class="cover-bottom"><button id="enter" class="primary cover-enter">TIPPE ZUM START </button><p>Ein kleiner Floh. Ein grosses Abenteuer.</p></div>
+</section>
+<section id="menu" class="screen menu" hidden>
+ <div class="menu-photo"></div><div class="menu-shade"></div><div class="snow snow-one"></div>
+ <header class="menu-top"><img src="./assets/brand.svg" alt="Aletsch Arena" class="brand"><button class="icon-button" id="settings-top" aria-label="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 3-1 3-3 1-2 5 3 2v3l4 3 3-2 3 1 4-4-1-3 2-3-3-4-3 1-2-3z"/><circle cx="12" cy="12" r="3"/></svg></button></header>
+ <div class="menu-title"><p class="eyebrow">DEIN NÄCHSTER GIPFEL WARTET</p><h2>GLETSCHI <span>JUMP</span></h2></div>
+ <div class="menu-hero"><div class="hero-halo"></div><img src="./assets/gletschi-3d.webp" alt="Gletschi mit blauem Fell, roter Nase und roten Schuhen"><div class="ice-rock"></div></div>
+ <div class="menu-bottom">
+  <div class="best-card"><div><span class="small-label">DEIN HÖHENREKORD</span><strong id="menu-best">0 <small>m</small></strong></div><span class="best-chip" id="goal">AUF GEHT’S!</span></div>
+  <button id="play" class="primary play"><span aria-hidden="true">▶</span> SPIELEN </button>
+  <button id="training" class="secondary">Erst mal üben </button>
+  <nav class="menu-nav" aria-label="Spielmenü">
+   <button id="records"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v7a4 4 0 0 1-8 0zM8 5H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4M12 14v6m-5 1h10"/></svg>Bestenliste</button>
+   <button id="howto"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-2 1-2 2-2 3m0 3h.01"/></svg>So geht’s</button>
+   <button id="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>Optionen</button>
+  </nav>
+ </div>
+</section>
+<section id="game" class="screen game" hidden>
+ <canvas id="world" aria-label="Gletschi springt von Plattform zu Plattform. Halte den Sprungknopf oder die Leertaste, dann lasse los."></canvas>
+ <header class="hud"><button id="pause" class="icon-button" aria-label="Spiel pausieren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button><div class="altitude"><span id="zone">GLETSCHERSTART</span><strong><span id="height">0</span><small> m</small></strong></div><div class="lives"><span id="hearts" aria-label="3 Leben">♥♥♥</span><span id="score">0 PUNKTE</span></div></header>
+ <button id="skip-training" hidden>Training überspringen</button><div id="buffs" class="buffs"></div>
+ <div id="toast" class="toast" aria-live="polite"></div>
+ <div class="game-bottom"><div id="hint" class="hint">Halten, aufladen, loslassen.</div><button id="jump" class="jump" aria-label="Gedrückt halten zum Aufladen, loslassen zum Springen"><span class="charge-track"><span id="charge-fill"></span><i id="sweet-marker"></i></span><span class="jump-label"><span id="jump-word">GEDRÜCKT HALTEN</span></span></button></div>
+ <div id="debug" hidden></div>
+</section>
+<section id="result" class="screen result" hidden>
+ <div class="result-bg"></div><div class="result-content"><span class="eyebrow">DEIN ABENTEUER</span><h2 id="result-title">HOCH HINAUS!</h2><div class="result-mascot"><img src="./assets/gletschi-3d.webp" alt="Gletschi"></div><div class="result-height"><strong id="result-height">0</strong><span>HÖHENMETER</span></div><p id="result-record" class="record-message"></p><div class="result-stats"><div><strong id="result-score">0</strong><span>Punkte</span></div><div><strong id="result-perfect">0</strong><span>Perfekte Sprünge</span></div></div><form id="score-form"><label for="score-name">Dein Anzeigename</label><input id="score-name" minlength="2" maxlength="20" required autocomplete="nickname"><button id="save-score" class="secondary">HIGHSCORE SPEICHERN</button><p id="save-status" role="status"></p></form><button id="again" class="primary">NOCHMALS! </button><button id="share" class="secondary">Rekord teilen</button><button id="back-menu" class="text-button">Zurück ins Menü</button></div>
+</section>
+<dialog id="sheet"><div class="sheet-top"><span id="sheet-kicker" class="eyebrow">GLETSCHI JUMP</span><button id="close-sheet" class="icon-button" aria-label="Schliessen">✕</button></div><div id="sheet-content"></div></dialog>
+<div id="notice" class="notice" role="status"></div>
+</main>
+<noscript>Für Gletschi Jump muss JavaScript aktiviert sein.</noscript>
+<script type="module" src="./client.js?v=20261114"></script>
+</body></html>
